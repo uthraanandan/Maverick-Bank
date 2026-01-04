@@ -1,0 +1,104 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.register-form {
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  width: 500px;
+  max-width: 90%;
+  animation: fadeIn 0.8s ease-in-out;
+}
+.register-logo {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 100px;
+  height: 80px;
+  object-fit: contain;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.register-form-header {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #333;
+}
+.register-form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem; 
+}
+.register-form-content label {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+.register-form-content input,
+.register-form-content select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.register-form-content input:focus,
+.register-form-content select:focus {
+  border-color: #6a5acd;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(106, 90, 205, 0.3);
+}
+.register-form-content button {
+  width: 100%;
+  padding: 1rem;
+  margin-top: 0.5rem;
+  background: linear-gradient(135deg, #6a5acd, #7b68ee);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.register-form-content button:hover {
+  background: linear-gradient(135deg, #7b68ee, #6a5acd);
+  transform: translateY(-2px);
+}
+.register-form:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+.error-message {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: -0.5rem;
+}
+
+.success-a {
+  color: green;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}

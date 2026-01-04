@@ -1,0 +1,152 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: #0a0f2a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+.dashboard-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px; 
+  background: #10182f;
+}
+
+.dashboard-logo {
+  height: 80px; 
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+.dashboard-nav {
+  display: flex;
+  gap: 12px;
+}
+
+
+.dashboard-nav button {
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background: #d62828;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dashboard-nav button:hover {
+  background: #ff4040;
+}
+
+
+.dashboard-nav button.home-btn {
+  background: #fca311 !important; 
+  color: #0a0f2a !important;      
+}
+
+.dashboard-nav button.home-btn:hover {
+  background: #e5a000 !important; 
+}
+
+
+.welcome-section {
+  text-align: center;
+  margin: 20px 0; 
+}
+
+.welcome-section h1 {
+  font-size: 2rem; 
+  margin-bottom: 6px;
+  color: #fca311;
+  text-shadow: 0px 0px 8px rgba(252, 163, 17, 0.4);
+}
+
+.welcome-symbol {
+  font-size: 2.5rem;
+  color: #fca311;
+}
+
+.feature-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  width: 100%;
+  max-width: 900px; 
+  margin-top: 15px; 
+  padding: 0 10px;
+}
+
+.feature-card {
+  background: linear-gradient(145deg, #10182f, #0d1325);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5), 0 0 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #ddd;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 180px; 
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+.feature-card h2 {
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  color: #ddd;
+}
+
+.feature-card p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #bbb;
+  flex-grow: 1; 
+}
+
+.feature-card button {
+  background: #fca311;
+  color: #0a0f2a;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  align-self: center;
+}
+
+.feature-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(252, 163, 17, 0.5);
+}
+
+
+
+@media (max-width: 600px) {
+  .feature-cards-container {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dashboard-nav {
+    justify-content: center;
+  }
+}

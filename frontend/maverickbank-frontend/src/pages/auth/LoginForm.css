@@ -1,0 +1,176 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;    
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0 20px;
+  box-sizing: border-box;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f0f4ff, #dbeafe, #f8fafc);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.login-form {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18), 
+              0 0 15px rgba(37, 99, 235, 0.08);
+  max-width: 430px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 32px;
+  box-sizing: border-box;
+  overflow: hidden;
+  align-items: center;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22),
+              0 0 20px rgba(37, 99, 235, 0.12);
+}
+.auth-logo {
+  position: absolute;
+  top: 2px;
+  left: 15px;
+  max-width: 120px;
+  height: auto;
+}
+
+.tagline {
+  position: absolute;
+  top: 55px;
+  left: 15px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.login-form h2 {
+  width: 100%;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #1e293b;
+  margin-top: 70px;
+  margin-bottom: 24px;
+}
+
+.login-form label {
+  width: 100%;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  box-sizing: border-box;
+  margin-bottom: 22px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+.login-form button {
+  width: 100%;
+  padding: 16px 0;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: white;
+  background-color: #2563eb;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 6px;
+}
+
+.login-form button:hover {
+  background-color: #1e40af;
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.5);
+}
+.auth-links {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.auth-links a {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.auth-links a:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+.login-form p {
+  font-size: 0.9rem;
+  color: #475569;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-form p a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-form p a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .login-form {
+    max-width: 95vw;
+    padding: 30px 20px;
+  }
+
+  .auth-logo {
+    top: 15px;
+    left: 15px;
+    width: 100px;
+  }
+
+  .tagline {
+    top: 50px;
+    font-size: 0.7rem;
+  }
+
+  .login-form h2 {
+    margin-top: 90px;
+  }
+
+  .login-form button {
+    font-size: 1rem;
+  }
+}

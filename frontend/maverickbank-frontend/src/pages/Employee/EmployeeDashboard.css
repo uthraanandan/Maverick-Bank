@@ -1,0 +1,73 @@
+.employee-dashboard-container {
+  min-height: 100vh;
+  background: #0a0f2a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+.employee-dashboard-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: #10182f;
+  border-bottom: none;
+}
+
+.employee-dashboard-logo {
+  height: 80px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+.employee-dashboard-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.employee-dashboard-nav button {
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background: #fca311; 
+  color: #0a0f2a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.employee-dashboard-nav button:hover {
+  background: #fca311; 
+  transform: scale(1.05);
+}
+
+.employee-logout-btn {
+  background: #d62828 !important;
+  color: #fff !important;
+}
+
+.employee-logout-btn:hover {
+  background: #ff4040 !important;
+}
+
+.employee-welcome-section {
+  text-align: center;
+  margin: 40px 0 30px 0;
+}
+
+.employee-welcome-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #fca311;
+  text-shadow: 0px 0px 10px rgba(252, 163, 17, 0.4);
+}
+
+.employee-welcome-symbol {
+  font-size: 4rem;
+  color: #fca311;
+}
